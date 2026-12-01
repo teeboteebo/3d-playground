@@ -202,7 +202,7 @@ test.describe('physical room groups', () => {
       const drag = async (x: number, y: number, toX: number, toY: number) => {
         await page.mouse.move(x,y);
         await page.mouse.down();
-        await page.mouse.move(toX,toY,{ steps: 8 });
+        await page.mouse.move(toX,toY);
       };
       await selectBench();
       await drag(470,600,350,300);
